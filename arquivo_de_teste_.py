@@ -4,18 +4,22 @@ sys.path.insert(0, "src")
 
 from Lab_vetores.vetores import Vector
 
+# Vetores para teste
+u = Vector([5, 4])
+v = Vector([2, 1])
 
-# Teste de norma e versor
-v = Vector([3, 4])
+# Norma e versor
+print("Norma:", u.norma())
+print("Versor:", u.versor())
 
-print("Norma:", v.norma())
-print("Versor:", v.versor())
+# Soma
+print("Soma:", u.somar(v))
 
+# Subtração
+print("Subtração:", u.subtrair(v))
 
-# Teste de soma
-u = Vector([2, 3])
-w = Vector([4, 5])
+# Multiplicação por escalar
+print("Multiplicação por escalar:", u.multiplicar_escalar(3))
 
-resultado = u.somar(w)
-
-print("Soma:", resultado)
+# Produto escalar
+print("Produto escalar:", u.produto_escalar(v))

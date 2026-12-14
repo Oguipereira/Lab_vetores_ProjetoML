@@ -39,3 +39,29 @@ class Vector:
             )
         return Vector(self.components + outro.components)
 
+    # soma de vetores
+    def subtrair(self, outro):
+        if self.components.size != outro.components.size:
+            raise ValueError(
+                "Os vetores precisam ter o mesmo número de componentes."
+            )
+
+        return Vector(self.components - outro.components)
+
+    # multiplicação de vetores
+
+    def multiplicar_escalar(self, escalar):
+        return Vector(self.components * escalar)
+
+    
+    def produto_escalar(self, outro):
+        if self.components.size != outro.components.size:
+            raise ValueError(
+                "Os vetores precisam ter o mesmo número de componentes."
+            )
+
+        return np.dot(self.components, outro.components)
+
+
+
+
